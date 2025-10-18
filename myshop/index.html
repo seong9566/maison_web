@@ -1,0 +1,91 @@
+<!--@layout(/layout/basic/layout.html)-->
+
+
+
+<div class="titleArea">
+    <h2>My Account</h2>
+</div>
+
+
+<div module="layout_logincheck">
+    <!--
+        $url = /member/login.html
+    -->
+</div>
+
+
+<!--@css(/css/module/myshop/orderState.css)-->
+<!--@js(/js/module/myshop/orderState.js)-->
+
+
+<div class="myshop_tab">
+    <ul>
+        <li class="left active"><span>Orders</span></li>
+        <li class="right"><span>Personal Details</span></li>
+    </ul>
+</div>
+
+
+<div class="myshop_order" module="myshop_orderstate">
+    <div class="title">
+        <h3>My Order Status</h3>
+         <span>Last 3 months</span>
+    </div>
+    <div class="state">
+        <ul class="order">
+            <li>
+                <a href="{$shppiedBeforeUrl}">
+                    <strong>Awaiting Payment</strong>
+                    <span class="count">{$shppiedBeforeCount}</span>
+                </a>
+            </li>
+            <li>
+                <a href="{$shppiedStandbyUrl}">
+                    <strong>Preparing Shipment</strong>
+                    <span class="count">{$shppiedStandbyCount}</span>
+                </a>
+            </li>
+            <li>
+                <a href="{$shppiedBeginUrl}">
+                    <strong>In Transit</strong>
+                    <span class="count">{$shppiedBeginCount}</span>
+                </a>
+            </li>
+            <li>
+                <a href="{$shppiedComplateUrl}">
+                    <strong>Delivered</strong>
+                    <span class="count">{$shppiedComplateCount}</span>
+                </a>
+            </li>
+        </ul>
+        <ul class="cscs">
+            <li>
+                <a href="{$orderCancelUrl}">
+                    <strong>Cancellations</strong>
+                    <span class="count">{$orderCancelCount}</span>
+                </a>
+            </li>
+            <li>
+                <a href="{$orderExchangeUrl}">
+                    <strong>Exchanges</strong>
+                    <span class="count">{$orderExchangeCount}</span>
+                </a>
+            </li>
+            <li>
+                <a href="{$orderReturnUrl}">
+                    <strong>Returns</strong>
+                    <span class="count">{$orderReturnCount}</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+<div class="myshop_detail" module="myshop_main">
+    <ul>
+        <li class="modify"><a href="/member/modify.html">My Profile</a></li>
+        <li class="wishlist"><a href="/myshop/wish_list.html">Wish List <span class="count {$wish_count_display|display}">({$wish_count})</span></a></li>
+        <li class="address"><a href="/myshop/addr/list.html">Address Book</a></li>
+    </ul>
+</div>

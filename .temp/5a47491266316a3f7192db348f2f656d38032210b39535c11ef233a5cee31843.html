@@ -1,0 +1,60 @@
+<!--@layout(/layout-list.html)-->
+<!--@js(/js/jquery-ui.min.js)-->
+<!--@js(/js/detail-scroll.js)-->
+
+<!--
+    $category_page = /product/list.html
+    $project_page = /product/project.html
+    $jointbuy_page = /product/jointbuy.html
+-->
+
+<!-- 상단 제품 정보  -->
+<div module="product_detail">
+    <!--@css(/css/module/product/detail.css)-->
+    <!--@css(/board/review/ga09css/review.css)-->
+    <!--@css(/board/review/ga09css/jquery.bxslider.css)-->
+    <!--@js(/board/review/ga09js/review.js)-->
+    <!--@js(/board/review/ga09js/ga09.review.js)-->
+    <!--@js(/js/detailguide.js)-->
+	<!--@css(/css/detailguide.css)-->
+    
+    <div style="font-size:0; line-height:0;">
+        <input id="txtProductNo" type="hidden" value="{$product_no}" />
+        <div id="review_popup">
+            <div class="content"></div>
+        </div>
+    </div>
+
+    <div class="detailArea">
+        <div class="imgArea" module="product_image">
+            <div class="listImg" module="product_addimage">
+                <ul>
+                    <li style="display:none">{$add_img}</li>
+                    <li>{$add_img}</li>
+                    <li>{$add_img}</li>
+                </ul>
+            </div>
+
+            <div module="product_additional">
+                <!--@css(/css/module/product/additional.css)-->
+                <!--@css(/board/review/ga09css/photoreviewbutton.css)-->
+
+                <div id="prdDetail">
+                    <div id="prddetailimg">{$product_detail}</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="width:45%">
+        <div id="detail-right">
+            <div id="detailinfo">
+                <!--@import(/detail_infoarea.html)-->
+            </div>
+        </div>
+    </div>
+    <div style="clear:both"></div>
+</div>
+
+
+<!--@define(cmc_log)-->

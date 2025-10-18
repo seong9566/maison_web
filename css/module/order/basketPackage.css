@@ -1,0 +1,56 @@
+#listcontentWrap2 { margin-top:0 !important; }
+
+
+.cart_wrap { min-width:860px; }
+
+.cart_wrap > .cart_empty { font-size:16px; line-height:1em; color:#181818; font-weight:400; text-align:center; }
+.cart_wrap > .cart_empty .cart_title { margin:200px 0 40px; font-size:24px; line-height:1em; color:#181818; font-weight:400; }
+
+
+.inner {  }
+.inner > ul { display:table; width:100%; height:100%; vertical-align:middle; }
+.inner > ul > li { display:table-cell; width:50%; height:100%; vertical-align:top; }
+.inner > ul > li.left {  }
+.inner > ul > li.right {  }
+
+
+.inner > ul > li > .list_box {  }
+.inner > ul > li > .list_box > div > div {  }
+.inner > ul > li > .list_box > div > div > .box { margin:0 0 50px; }
+.inner > ul > li > .list_box > div > div > .box > .input { display:none; }
+.inner > ul > li > .list_box > div > div > .box > ul {  }
+.inner > ul > li > .list_box > div > div > .box > ul > li { position:relative; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .thumb_box { margin:0 0 20px -60px; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .thumb_box > a {  }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .thumb_box > a > img { width:100%; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box { margin:0 60px 0 0; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div {  }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div.top { margin:0 0 10px; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div.mid { margin:0 0 20px; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div.bot { text-align:right; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul { display:table; width:100%; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li { display:table-cell; vertical-align:top; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.name { width:auto; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.delt { width:130px; text-align:right; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.opti { width:auto; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan { width:130px; text-align:right; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan > .ec-base-qty2 { margin:0 -5px 0 0; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan > .ec-base-qty2 > * {  }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan > .ec-base-qty2 > a { display:inline-block; vertical-align:middle; position:static; width:20px; height:20px; line-height:20px; text-align:center; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan > .ec-base-qty2 > a > i { font-size:12px; line-height:20px; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > ul > li.quan > .ec-base-qty2 > input { display:inline-block; vertical-align:middle;width:20px; height:20px; border:0; padding:0; border-bottom:1px solid #000; text-align:center; border-radius:0; }
+.inner > ul > li > .list_box > div > div > .box > ul > li > .desc_box > div > .sale0 { display:none; }
+
+
+
+.inner > ul > li > .total_box { position:relative; height:100%; }
+.inner > ul > li > .total_box > .inner { position:sticky; top:150px; width:450px; margin:30% auto 0; padding:0 20px; }
+.inner > ul > li > .total_box > .inner > .total_box2 {  }
+.inner > ul > li > .total_box > .inner > .total_box2 > .cart_title { margin:0 0 40px; font-size:24px; line-height:1em; color:#181818; font-weight:400; }
+.inner > ul > li > .total_box > .inner > .total_box2 > .box { margin:0 0 20px; padding:0 0 20px; display:table; vertical-align:middle; width:100%; border-bottom:1px solid #e5e5e5; }
+.inner > ul > li > .total_box > .inner > .total_box2 > .box > .title { width:150px; display:table-cell; vertical-align:bottom; font-size:14px; line-height:1em; color:#181818; font-weight:400; }
+.inner > ul > li > .total_box > .inner > .total_box2 > .box > .price { width:auto; display:table-cell; vertical-align:bottom; font-size:14px; line-height:1em; color:#181818; font-weight:400; text-align:right; }
+.inner > ul > li > .total_box > .inner > .total_box2 > .box > .price strong { font-weight:400; }
+
+.inner > ul > li > .total_box > .inner > .button_box {  }
+.inner > ul > li > .total_box > .inner > .button_box > a { width:100%; padding:12px 0 10px; font-size:14px; font-family:'TAR', 'Nanum Gothic', sans-serif; }

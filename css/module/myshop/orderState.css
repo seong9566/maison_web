@@ -1,0 +1,34 @@
+#titleArea.myshop { padding-bottom:25px !important; }
+#titleArea.myshop > h2 { font-size:20px; }
+
+.myshop_tab { margin:0 0 100px; }
+.myshop_tab > ul { text-align:center; }
+.myshop_tab > ul > li { display:inline-block; vertical-align:middle; }
+.myshop_tab > ul > li > span { padding:11px 20px 9px; display:inline-block; font-size:14px; line-height:1em; color:#181818; font-weight:400; border:1px solid rgba( 0, 0, 0, 0 ); cursor:pointer; }
+.myshop_tab > ul > li.left > span { padding:11px 30px 9px; }
+.myshop_tab > ul > li.active > span { border:1px solid #181818; }
+
+
+
+
+.myshop_order { text-align:center; margin:0 auto 100px; max-width:450px; }
+.myshop_order > .title { margin:0 0 50px; }
+.myshop_order > .title > h3 { display:block; margin:0 auto 10px; width:fit-content; font-size:18px; font-weight:400; border-bottom:1px solid #000; }
+.myshop_order > .title > span { font-size:12px; line-height:1em; color:#999; font-weight:400; }
+
+.myshop_order > .state > ul {  }
+.myshop_order > .state > ul > li { display:inline-block; vertical-align:top; margin:0 0 10px; }
+.myshop_order > .state > ul > li > a > strong { font-size:16px; line-height:2em; color:#181818; font-weight:400; }
+.myshop_order > .state > ul > li > a > span { font-weight:700; color:#181818; }
+.myshop_order > .state > ul > li > a > span > span { font-size:18px; }
+
+.myshop_order > .state > ul.order {  }
+.myshop_order > .state > ul.order > li { width:48%; }
+.myshop_order > .state > ul.cscs { display:block; margin:20px auto 10px; padding:25px 0 0; width:fit-content; border-top:1px solid #e5e5e5; }
+.myshop_order > .state > ul.cscs > li { margin:0 20px; }
+
+.myshop_detail { text-align:center; margin:0 0 100px; display:none; }
+.myshop_detail > ul {  }
+.myshop_detail > ul > li { display:block; vertical-align:top; margin:0 0 40px; }
+.myshop_detail > ul > li > a { font-size:18px; line-height:1em; color:#181818; font-weight:400; }
+

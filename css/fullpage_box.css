@@ -1,0 +1,3 @@
+.fullpage_box { position:absolute; left:0; top:0; width:100%; height:100%; }
+.fullpage_box > ul { display:table; vertical-align:middle; width:100%; height:100%; }
+.fullpage_box > ul > li { position:relative; display:table-cell; vertical-align:middle; width:50%; height:100%; overflow:hidden; overflow-y:auto; }

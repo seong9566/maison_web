@@ -1,0 +1,24 @@
+<li id="anchorBoxId_{$product_no}">
+    <div class="prdpadding">
+        <div class="prdline"><a href="/product/detail.html{$param}"><div style="position:relative;"><div id="ga09img2"><img src="{$image_medium}" width=100% class=ga09img2 /></div></div><img src="{$image_big}" width=100% class=ga09img /></a></div>
+        
+    	<div class="colorWrap">
+            <div class="color {$colorchip_display|display}">
+                
+                <!-- 아래 컬러모양 안보이게 style="display: none;" -->
+                <div module="product_Colorchip" style="display: none;">
+                    <ul>
+                        <li class="chips" style="background-color:{$color}"></li>
+                        <li class="chips" style="background-color:{$color}"></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    
+        <p class="name" style="text-align: start; padding-left: 20px;"><a href="/product/detail.html{$param}">{$product_name|replace:#555555,#000}</a></p>
+    	<p class="prices" style="text-align: start; padding-left: 20px;"><span class="price normal{$prd_price_sale}">{$disp_product_price}</span><span class="price normal {$prd_price_sale|display}">{$prd_price_sale}</span></p>
+    	<p class="info {$summary_desc|display}">{$summary_desc}</p>
+        
+    	<p class="icon">{$soldout_icon}{$stock_icon}{$recommend_icon}{$new_icon}{$product_icons}{$benefit_icons}</p>
+    </div>
+</li>

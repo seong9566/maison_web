@@ -1,0 +1,55 @@
+<div class="box">
+    <div class="input"><input type="checkbox" id="{$chk_id}" name="{$chk_name}" /></div>
+    <ul>
+        <li class="left">
+            <div class="thumb_box"><a href="/product/detail.html{$param}"><img src="{$img}"></a></div>
+        </li>
+        <li class="right">
+            <div class="desc_box">
+                <div class="top">
+                    <ul>
+                        <li class="name">{$product_name_link}</li>
+                        <li class="delt"><a href="#none" onclick="{$action_move_item}" class="del">Remove</a></li>
+                    </ul>
+                </div>
+                <div class="mid">
+                    <ul>
+                        <li class="opti" module="Order_optionAll">
+                            <div class="optionDesc"><span class="{$product_name_display|display}"></span>{$option_detail_str}</div>
+                            <div class="optionDesc"><span class="{$product_name_display|display}"></span>{$option_detail_str}</div>
+                        </li>
+                        <li class="quan">
+                            <div class="ec-base-qty2 {$nplusevent_hide_display|display}">
+                                <a href="javascript:;" class="QuantityDown qtyDown" onclick="{$out_shortcut}"><i class="xi-minus"></i></a>
+                                {$form.quantity}
+                                <a href="javascript:;" class="QuantityUp qtyUp" onclick="{$add_shortcut}"><i class="xi-plus"></i></a>
+                            </div>
+                            <div class="ec-base-qty3 {$nplusevent_show_display|display}">{$quantity}</div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bot">
+                    <div id="{$product_purchase_price_div_id}">
+                        {$product_purchase_price_front_head}
+                        <strong>{$product_purchase_price_front}</strong>
+                        {$product_purchase_price_front_tail} 
+                        <span class="{$product_purchase_price_display|display}">
+                            <b>{$product_purchase_price_back_head}</b>
+                            {$product_purchase_price_back}{$product_purchase_price_back_tail}
+                        </span>
+                    </div>
+                    <div class="sale{$product_discount_price_front} {$product_discount_cnt_display|display}" id="{$product_discount_price_id}" >
+                        {$product_discount_price_front_head}
+                        <span class="txtWarn">-{$product_discount_price_front}</span>
+                        {$product_discount_price_front_tail} 
+                        <span class="{$product_discount_price_ref_display|display}">
+                            <b>{$product_discount_price_back_head}</b>
+                            {$product_discount_price_back}
+                        </span>
+                        {$product_discount_price_back_tail}
+                    </div>
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>

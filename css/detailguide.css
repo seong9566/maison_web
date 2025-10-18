@@ -1,0 +1,53 @@
+#detailguide { margin:0px 0; font-size:11px; letter-spacing:0; color:#000;  margin-bottom:25px;}
+
+#detailguide .inner { padding:0px 0 0px 0; font-size:11px; line-height:18px; font-weight:400; letter-spacing:0; margin-bottom:0px; }
+#detailguide .accordion-label {
+    color: #111;
+    display: flex;
+    line-height: 16px;
+    padding: 0px 0;
+    position: relative;
+    text-decoration: none;
+    margin-bottom:8px;
+}
+
+#detailguide .accordion-label:after {
+    background: transparent url(/web/upload/ga09/guideopen.png) center center no-repeat;
+    background-size: 7px 7px;
+    content: '';
+    display: block;
+    height: auto;
+    position: relative;
+    font-family: sans-serif;
+    right: 0px;
+    top: 0;
+    width: 9px;
+    margin-left: 10px;
+}
+
+#detailguide .accordion-label.ui-state-active:after {
+    background: transparent url(/web/upload/ga09/guideclose.png) center center no-repeat;
+    background-size: 7px 7px;
+}
+
+
+
+
+
+.description-size { margin:0px 0; font-size:11px; letter-spacing:0; color:#000;  margin-top:0px;}
+
+.description-size .inner { padding:0px 0 0px 0; font-size:11px; line-height:18px; font-weight:400; letter-spacing:0; margin-bottom:0px; }
+.description-size .accordion-label {
+    color: #111;
+    display: flex;
+    line-height: 16px;
+    padding: 0px 0;
+    position: relative;
+    text-decoration: none;
+    margin-bottom:8px;
+    text-decoration: underline 1px;
+    text-underline-offset: 4px;
+}
+
+
+

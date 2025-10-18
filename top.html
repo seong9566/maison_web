@@ -1,0 +1,84 @@
+<!--@css(/css/top.css)-->
+<!--@js(/js/top.js)-->
+
+
+<div class="topbg_back"></div>
+<div class="inner">
+
+    <!-- 상단 좌측 -->
+    <div style="float:left">
+        <div id="toplogo" class="big"><a href="/"><img src="//ecimg.cafe24img.com/pg838b44963923026/rocksobeat/web/upload/ga09/logo.png"></a></div>
+        <div id="menubar">
+            <nav>
+                <div class="container">
+                    <ul>
+
+                        <!-- ★온라인스토어를 제외한 메뉴는 수동으로 관리합니다★ -->
+                        <!-- 온라인스토어(상품판매메뉴)는 상품관리의 메뉴와 연동되어 나타납니다 -->
+
+                        <li><a href="/about.html"><span>ABOUT US</span></a></li>
+
+                        <li><a href="/product/list.html?cate_no=42"><span>SHOP</span></a></li>
+
+                        <!--
+                        <li>
+							<a href="/shop.html"><span>ONLINE STORE</span></a>
+                            <ul module="Layout_category">
+                                <li><a href="/product/list.html{$param}">{$name}</a></li>
+                                <li><a href="/product/list.html{$param}">{$name}</a></li>
+                            </ul>
+                        </li>
+                        -->
+
+                        <!-- 컬렉션의 주소 숫자는 상품관리와 매칭해주세요 -->
+                        <li><a href="/collection.html?cate_no=43"><span>COLLECTION</span></a></li>
+
+                    </ul>    
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- 상단 좌측 -->
+
+    <div id="main-right">
+        <!-- 상단 우측 (수정 금지) -->
+        <div style="float:right; margin-top:2px">
+            <!-- 검색 -->
+            <div id="topsearch">
+                <div class="search-bar">
+                    <div module="Layout_SearchHeader">
+                        <!--
+                            $product_page=/product/detail.html
+                            $category_page=/product/list.html
+                        -->
+                        <fieldset id="search_fieldset">{$form.keyword}<a onclick="{$action_search_submit}"><b></b><c></c></a></fieldset>
+                    </div> 
+                </div>
+            </div>
+
+            <!-- 장바구니 -->
+            <div module="Layout_orderBasketcount" onclick="location.href='/order/basket.html'" id="topcarticon">
+                <span><b></b><c></c></span>
+                <strong>{$basket_count}</strong>
+            </div>
+
+            <!-- 로그인/로그아웃 메뉴 -->
+            <div id="log" module="Layout_stateLogoff">
+                <span style="cursor:pointer" onclick="location.href='/myshop/index.html'">
+                    <b></b><c></c>
+                </span>
+                <!-- <a href="/member/join.html">REGISTER</a> -->
+            </div>
+            <div id="log" module="Layout_stateLogon">
+                <a href="/myshop/index.html">
+                    <b></b><c></c>
+                </a>
+                <!-- <a href="/member/modify.html">MY INFO</a> -->
+            </div>
+        </div>
+        <!-- 상단 우측 (수정 금지) -->
+    </div>
+
+
+    <div style="clear:both"></div>
+</div>

@@ -1,0 +1,52 @@
+<div class="ec-base-prdInfo">
+    <input type="checkbox" id="{$chk_id}" name="{$chk_name}">
+    <div class="prdBox">
+        <div class="thumbnail"><a href="/product/detail.html{$param}"><img src="{$img}" alt="" width="71" height="71" /></a></div>
+        <div class="description">
+            <strong class="prdName" title="상품명"><span id="{$prod_id}">{$product_name_link}</span> {$icon} {$today_arrival_icon} {$pickup_icon} {$benefit_icons}</strong>
+            <p class="ec-base-help txtWarn txt11 {$exclusive_purchase_olny|display}"> 단독구매상품</p>
+            <ul class="info">
+                <li class="{$shipping_info_show_display|display}">배송 :
+                    <span class="{$delv_price_display|display}">{$delv_price_front_head}{$delv_price_front}{$delv_price_front_tail}<span class="refer {$delv_ref_display|display}">{$delv_price_back_head}{$delv_price_back}{$delv_price_back_tail}</span></span>[{$delv_type}] / 해외배송
+                </li>
+                <li class="{$subscription_show_display|display}">배송주기 <span class="txtEm">{$subscription_option_str}</span></li>
+                <li class="{$product_weight_display|display}">상품중량: <span>{$product_weight}kg * {$quantity}개 = {$total_product_weight}kg</span></li>
+                <li>
+                    <ul class="price">
+                        <li id="{$product_purchase_price_div_id}">상품구매금액: {$product_purchase_price_front_head}<strong>{$product_purchase_price_front}</strong>{$product_purchase_price_front_tail} <span class="{$product_purchase_price_display|display}"><span>{$product_purchase_price_back_head}</span>{$product_purchase_price_back}{$product_purchase_price_back_tail}</span></li>
+                        <li class="{$product_discount_cnt_display|display}" id="{$product_discount_price_id}" >할인금액: {$product_discount_price_front_head}<span class="txtWarn">-{$product_discount_price_front}</span>{$product_discount_price_front_tail} <span class="{$product_discount_price_ref_display|display}"><span>{$product_discount_price_back_head}</span>{$product_discount_price_back}</span>{$product_discount_price_back_tail}</li>
+                    </ul>
+                </li>
+                <li class="ec-base-qty {$nplusevent_hide_display|display}">
+                    <a href="javascript:;" class="QuantityDown qtyDown" onclick="{$out_shortcut}"><img alt="down" src="//img.echosting.cafe24.com/skin/mobile_ko_KR/order/ico_quantity_down.jpg" width="33" height="29"></a>
+                    {$form.quantity}
+                    <a href="javascript:;" class="QuantityUp qtyUp" onclick="{$add_shortcut}"><img alt="up" src="//img.echosting.cafe24.com/skin/mobile_ko_KR/order/ico_quantity_up.jpg" width="33" height="29" ></a>
+                    <span><a href="#none" class="btnBasic" onclick="{$action_modify}">변경</a></span>
+                </li>
+                <li class="ec-base-qty {$nplusevent_show_display|display}">{$quantity}</li>
+            </ul>
+        </div>
+    </div>
+    <ul class="option" module="Order_optionAll">
+        <li>
+            <div class="name">
+                <span class="optionDesc"><span class="{$product_name_display|display}">{$product_name} : </span>{$option_str} <span class="{$qty_display|display}">({$qty}개)</span></span>
+            </div>
+            <div class="{$nplusevent_hide_display|display}"><a href="#none" class="btnBasic {$option_change_display|display}" onclick="{$action_option_change}">옵션변경</a></div>
+        </li>
+        <li>
+            <div class="name">
+                <span class="optionDesc"><span class="{$product_name_display|display}">{$product_name} : </span>{$option_str} <span class="{$qty_display|display}">({$qty}개)</span></span>
+            </div>
+            <div class="{$nplusevent_hide_display|display}"><a href="#none" class="btnBasic {$option_change_display|display}" onclick="{$action_option_change}">옵션변경</a></div>
+        </li>
+    </ul>
+    <div class="ec-base-button">
+        <div class="gLeft">
+            <a href="#none" onclick="{$action_move_item}" class="btnNormal">삭제</a>
+            <a href="#none" onclick="{$action_wish_item}" class="btnNormal">관심상품</a>
+        </div>
+        <a href="#none" onclick="{$action_buy_item}" class="btnStrong {$subscription_hide_display|display}">주문하기</a>
+        <a href="#none" onclick="{$action_buy_item}" class="btnStrong {$subscription_show_display|display}">정기배송 신청</a>
+    </div>
+</div>

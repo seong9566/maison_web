@@ -1,0 +1,48 @@
+<!--@layout(/layout/basic/custom.html)-->
+
+
+<div class="fullpage_box">
+    <!--@css(/css/fullpage_box.css)-->
+    <ul>
+        <li style="background:url( '//ecimg.cafe24img.com/pg838b44963923026/rocksobeat/webkod/login.jpg' ) no-repeat; background-size:cover; background-position:center;"></li>
+        <li>
+            <div module="member_login" class="inner">
+                <!--@css(/css/module/member/login.css)-->
+                <!--
+                    $defaultReturnUrl = /index.html
+                    $forbidIpUrl = member/adminFail.html
+                -->
+                <div class="title_box">
+                    <div class="title">Sign in or register to create a profile</div>
+                    <div class="text">
+                        <span>Enter the e-mail affiliated with your profile below if you're signing in. <br>Creating a profile? Please enter the email address that you'd like to sign up with.</span>
+                    </div>
+                </div>
+                <div class="input_box">
+                    <label class="idbox" title="{$login_id_type_text}"><span>E-mail *</span>{$form.member_id}</label>
+                    <label class="pwbox" title="Password"><span>Password *</span>{$form.member_passwd}</label>
+                    <a href="#none" onclick="{$action_func_login}">Login</a>
+                </div>
+                <div class="find_box">
+                    <ul>
+                        <li><a href="/member/id/find_id.html">Forgot ID</a></li>
+                        <li><span>/</span></li>
+                        <li><a href="/member/passwd/find_passwd_info.html">Forgot Password</a></li>
+                    </ul>
+                </div>
+                <div class="btn_box">
+                    <ul>
+                        <li><a href="/member/join.html">Sign Up</a></li>
+                        <li class="naver {$display_naver|display}"><span><b>Login with Naver</b></span></li>
+                        <li class="facebook {$display_facebook|display}"><span><b>Login with Facebook</b></span></li>
+                        <li class="google {$display_google|display}"><span><b>Login with Google</b></span></li>
+                        <li class="kakao2 {$display_kakao|display}"><span><b>Start with Kakao</b></span></li>
+                        <li class="line {$display_line|display}"><span><b>Login with LINE</b></span></li>
+                        <li class="apple {$display_apple|display}"><span><b>Login with Apple</b></span></li>
+                        <li class="yahoojp {$display_yahoojp|display}"><span><b>Log in with your Yahoo</b></span></li>
+                    </ul>
+                </div>
+            </div>
+        </li>
+    </ul>
+</div>
